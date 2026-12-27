@@ -20,7 +20,11 @@ export default function AboutPage() {
         </p>
         <h2>What a post is allowed to claim</h2>
         <p>
-          Scores, tables, and records are copied from a named source, usually an official scorecard. Quotations are used only when the words were actually said, in an interview for this desk or in a published source that is cited.
+                    Scores, figures, and records are taken from a named source, such as a scorecard or a published report. Quotations are used only when the words were actually said and the source is cited.
+        </p>
+                <h2>Who writes it</h2>
+        <p>
+          DoosraDesk is run by Abdullah Kareem, a cricket fan from Pakistan who writes about the game he follows.
         </p>
         <h2>Corrections</h2>
         <p>
