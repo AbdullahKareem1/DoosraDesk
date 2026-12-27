@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Deploy se pehle `url` aur `contactEmail` apne hisaab se badlein.
  * Canonical links, sitemap, robots, RSS aur Open Graph isi `url` se bante hain.
  */
@@ -7,7 +7,7 @@ export const siteConfig = {
   tagline: "Cricket writing from the other side of the ball.",
   description:
     "DoosraDesk is an independent cricket blog for match analysis, player stories, the Pakistan Super League, international cricket, and records.",
-  url: "https://doosradesk.pages.dev",
+  url: "https://www.doosradesk.workers.dev",
   locale: "en_US",
   language: "en",
   contactEmail: "doosradesk@gmail.com",
