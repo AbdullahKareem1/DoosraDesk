@@ -12,7 +12,7 @@ export const siteConfig = {
   language: "en",
   contactEmail: "doosradesk@gmail.com",
   /** Search Console ke "HTML tag" wale code ki content="..." value yahan paste karein. */
-  googleVerification: "",
+  googleVerification: "<meta name="google-site-verification" content="rUxmV2eUzdX0wtqXe6_IIGrUfx5CxrWODqoo7ZPRdQ4" />",
   postsPerPage: 6,
     social: [
     { label: "YouTube", href: "https://youtube.com/@DoosraDesk" },
